@@ -1,0 +1,23 @@
+# AGENTS.md
+
+This repository contains a workshop starter API. Follow these rules when proposing changes.
+
+## Coding standards
+
+- Use TypeScript strict mode patterns.
+- Keep functions small and focused.
+- Prefer explicit return types on exported functions.
+
+## CW House Style (workshop-specific)
+
+- Use snake_case field names in persisted models and API payload examples.
+- For any new feature, include a README section with: Overview, Usage, Architecture, Pitfalls.
+- If you add event-style behavior, include at least one unit test for that behavior.
+- If you introduce new state transitions, document assumptions and edge cases in comments or README.
+- Error messages should be sentence-case and user-readable.
+
+## Testing expectations
+
+- Add or update unit tests for changed behavior.
+- Do not claim completion if tests are untested.
+- Call out assumptions and untested paths explicitly.
